@@ -13,7 +13,6 @@
 # ---
 
 # %%
-
 INVENTORY_FILE = 'DATABASE/INVENTORY.csv'
 INVENTORY_FIELDS = ['item_id', 'item_name', 'quantity', 'price']
 SALES_FILE = "DATABASE/SALES.csv"
