@@ -16,12 +16,12 @@
 # %%
 
 def drawLine():
-    print("|--------------------------------------|")
+    print("├──────────────────────────────────────┤")
 
 
 def alignTextCenter(text: str, width: int = 38):
-    return f"|{text.center(width)}|"
+    return f"│{text.center(width)} │"
 
 
 def alignTextLeft(text: str, width: int = 38):
-    return f"|{text.ljust(width)}|"
+    return f"│{text.ljust(width)}│"
